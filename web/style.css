@@ -13,3 +13,10 @@ strong{font-size:1.45rem;padding:20px 12px;text-align:center;background:#fff5da;
 progress{width:100%;accent-color:#14766c}
 footer{padding:18px;text-align:center;font-size:.86rem;color:#725761}
 pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.secret{display:flex;gap:6px;min-width:0}
+.secret input{min-width:0}
+.secret button{width:auto;font-size:.84rem;padding:8px}
+h2{font-size:1.15rem;line-height:1.3;margin:10px 0 0}
+dialog{border:none;border-radius:20px;max-width:min(360px,92vw)}
+dialog form{display:grid;gap:12px}
+dialog::backdrop{background:#41253877}

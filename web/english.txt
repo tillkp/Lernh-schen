@@ -1,0 +1,30 @@
+Englisch: Hello!|hello|hallo
+Englisch: Hello!|good morning|guten Morgen
+Englisch: Hello!|good evening|guten Abend
+Englisch: Hello!|good night|gute Nacht
+Englisch: Hello!|please|bitte
+Englisch: Hello!|thank you|danke
+Englisch: Hello!|see you tomorrow|bis morgen
+Englisch: Hello!|How are you?|Wie geht es dir?
+Englisch: Hello!|What is your name?|Wie heißt du?
+Englisch: Hello!|goodbye|auf Wiedersehen;tschüss
+Englisch: School|a pencil|ein Bleistift
+Englisch: School|a book|ein Buch
+Englisch: School|a ruler|ein Lineal
+Englisch: School|a school bag|eine Schultasche
+Englisch: School|a desk|ein Schreibtisch
+Englisch: School|a teacher|ein Lehrer;eine Lehrerin
+Englisch: School|a classroom|ein Klassenzimmer
+Englisch: School|a lesson|eine Unterrichtsstunde
+Englisch: School|to read|lesen
+Englisch: School|to write|schreiben
+Englisch: Animals|a rabbit|ein Kaninchen
+Englisch: Animals|a horse|ein Pferd
+Englisch: Animals|a cat|eine Katze
+Englisch: Animals|a dog|ein Hund
+Englisch: Animals|a mouse|eine Maus
+Englisch: Animals|a fox|ein Fuchs
+Englisch: Animals|a bird|ein Vogel
+Englisch: Animals|a fish|ein Fisch
+Englisch: Animals|a butterfly|ein Schmetterling
+Englisch: Animals|an owl|eine Eule
