@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env*
+*.jks
+*.keystore
+*.backup.json
+local.properties
+.gradle/
+**/build/
+__pycache__/
